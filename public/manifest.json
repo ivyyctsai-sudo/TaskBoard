@@ -1,0 +1,18 @@
+{
+  "name": "PM TaskBoard",
+  "short_name": "TaskBoard",
+  "description": "個人 PM 跨裝置任務、溝通決策、交辦催辦、專案與系統日誌追蹤系統",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1d4ed8",
+  "lang": "zh-TW",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
